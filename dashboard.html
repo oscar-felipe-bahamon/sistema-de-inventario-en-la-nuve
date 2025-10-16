@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Inventario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+  <aside class="sidebar">
+    <img src="img/logo.png" alt="Logo del sistema" class="logo-sidebar">
+    <nav>
+      <button class="nav-btn">Dashboard</button>
+      <button class="nav-btn">Productos</button>
+      <button class="nav-btn">Categorías</button>
+    </nav>
+
+    <!-- Tarjeta del colaborador -->
+    <div class="user-card">
+      <div class="user-circle">FQ</div>
+      <div class="user-details">
+        <p class="user-name">Fabio Quevedo</p>
+        <p class="user-role">Rol: Colaborador</p>
+        <button class="logout-btn">Cerrar sesión</button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <!-- Header del dashboard -->
+    <header class="main-header">
+      <h1 class="dashboard-title">Dashboard</h1>
+    </header>
+
+    <section class="cards-section">
+      <div class="card light-card">
+        <h3>Total Productos</h3>
+        <p class="value green">13</p>
+      </div>
+      <div class="card light-card">
+        <h3>Valor Total</h3>
+        <p class="value green">$33,346,620 COP</p>
+      </div>
+      <div class="card light-card">
+        <h3>Stock Bajo</h3>
+        <p class="value yellow">3</p>
+      </div>
+      <div class="card light-card">
+        <h3>Agotados</h3>
+        <p class="value red">3</p>
+      </div>
+    </section>
+
+    <section class="alertas-section">
+      <h2>Alertas Activas</h2>
+      <table class="alertas-table">
+        <thead>
+          <tr>
+            <th>Marca</th>
+            <th>Precio</th>
+            <th>Stock</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Samsung Galaxy S24</td><td>$3,499,000</td><td>12</td></tr>
+          <tr><td>Apple iPhone 15</td><td>$5,999,000</td><td>5</td></tr>
+          <tr><td>Xiaomi 13 Pro</td><td>$2,499,000</td><td>9</td></tr>
+          <tr><td>Motorola Edge 50</td><td>$1,899,000</td><td>3</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+</body>
+</html>
+

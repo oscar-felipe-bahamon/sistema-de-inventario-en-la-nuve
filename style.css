@@ -1,0 +1,237 @@
+/* ===== GENERAL ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5;
+  color: #222;
+}
+
+/* ===== LOGIN ===== */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #a8dadc, #457b9d);
+}
+
+.login-container {
+  background-color: #eceff1;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 320px;
+  transition: transform 0.3s;
+}
+
+.login-container:hover {
+  transform: scale(1.02);
+}
+
+.logo {
+  width: 200px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #1d3557;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #457b9d;
+}
+
+/* ===== DASHBOARD ===== */
+.dashboard-body {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: #e0e0e0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.logo-sidebar {
+  width: 200px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+/* Navegación */
+.nav-btn {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.nav-btn:hover {
+  background-color: #333;
+}
+
+/* Información del colaborador */
+.user-card {
+  background-color: #eceff1;
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-top: 20px;
+  transition: transform 0.3s;
+}
+
+.user-card:hover {
+  transform: scale(1.02);
+}
+
+.user-circle {
+  background-color: #000;
+  color: white;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.user-name, .user-role {
+  margin: 0;
+  font-weight: bold;
+}
+
+.logout-btn {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #c1121f;
+}
+
+/* Main */
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Tarjetas */
+.cards-section {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1;
+  min-width: 200px;
+  transition: transform 0.3s;
+  color: #000;
+  font-weight: bold;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.value {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.green {
+  color: #00b050;
+}
+
+.yellow {
+  color: #ffcc00;
+}
+
+.red {
+  color: #d32f2f;
+}
+
+/* Alertas */
+.alertas-section {
+  margin-top: 30px;
+  background-color: #eceff1;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.alertas-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.alertas-table th, .alertas-table td {
+  border: 1px solid #b0bec5;
+  padding: 10px;
+  text-align: center;
+}
+
+footer {
+  font-weight: bold;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 2rem;         
+  margin-top: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-top {
+  margin-top: -10px; /* mueve los botones un poco hacia arriba */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
